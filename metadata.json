@@ -1,0 +1,6 @@
+{
+  "name": "Cameroonian Cocoa Showcase",
+  "description": "An interactive scroll-based digital experience celebrating the journey of Cameroon's sacred cocoa, from pod to Toghu-patterned chocolate bar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
